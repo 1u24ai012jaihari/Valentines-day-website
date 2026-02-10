@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-love-50 text-gray-800 antialiased overflow-x-hidden;
+  }
+}
+
+/* Custom continuous floating hearts */
+.floating-heart {
+  position: absolute;
+  color: #fb7185;
+  font-size: 2rem;
+  opacity: 0.6;
+  animation: float-up 6s ease-in infinite;
+  pointer-events: none;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+
+@keyframes float-up {
+  0% {
+    transform: translateY(100vh) scale(0.5);
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: translateY(-10vh) scale(1.2) rotate(360deg);
+    opacity: 0;
+  }
+}
