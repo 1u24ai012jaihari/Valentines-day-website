@@ -1,5 +1,6 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import { LoveProvider } from './context/LoveContext';
 import LandingPage from './pages/LandingPage';
 import FortuneTeller from './pages/FortuneTeller';
@@ -22,6 +23,7 @@ function App() {
             <Route path="/reveal" element={<GrandReveal />} />
           </Routes>
         </div>
+        <Analytics />
       </Router>
     </LoveProvider>
   );
